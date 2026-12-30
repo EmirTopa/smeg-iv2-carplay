@@ -4,6 +4,10 @@ The dealer said this screen does not support CarPlay. The software for it was al
 
 > **Tested on one car.** You do this at your own risk. A mistake with these files could leave the screen not working. Only do it on a car you own, while parked.
 
+| The new CarPlay icon in the car's menu | CarPlay running on the factory screen |
+|---|---|
+| ![Apple CarPlay icon in the car's menu](docs/images/carplay-icon.jpg) | ![CarPlay home screen on the car's factory display](docs/images/carplay-running.jpg) |
+
 ## Will it work on mine?
 
 | | The car this was done on |
@@ -27,6 +31,24 @@ Two things to know first:
 - A computer with Python 3.8 or later (only tested on a Mac)
 - An empty USB stick, 32 GB or smaller, formatted as FAT32 with the MBR scheme. The examples call it `CAR`
 - A USB cable that carries data. **Have a second one ready**, see [the cable lesson](#the-cable-lesson)
+
+## Recommended: do it with Claude Code
+
+I did this with [Claude Code](https://claude.com/claude-code) and recommend you do too. It can run the read-only checks, explain any error, and make sure you don't skip a step. The guide also works without it.
+
+1. Download this project and open its folder in Claude Code.
+2. Paste this:
+
+```text
+Help me turn on CarPlay in my car with this project. Read CLAUDE.md, README.md and
+docs/troubleshooting.md first. Take me through one step at a time and check each
+result before we go on. Do not change anything in the car until the backup is
+checked and saved in two places and I have said yes.
+```
+
+It gets its safety rules from [CLAUDE.md](CLAUDE.md). When something is about to change in the car, **you** type the confirmation, not Claude. Your computer is on the iPhone's hotspot during this, so Claude Code uses your mobile data.
+
+It can still make mistakes. If it suggests skipping a check, using a different firmware or editing other settings, say no. What Claude Code reads is sent to Anthropic, so don't ask it to open the files in your backup. The tool checks them without showing your contacts.
 
 ## Your backup is private
 
