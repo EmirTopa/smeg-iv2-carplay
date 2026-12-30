@@ -1,0 +1,10 @@
+# Your backup holds your phone contacts and paired phones. Never publish it.
+backup*/
+*.sqlite
+*.inf
+# Do not redistribute the manufacturer's firmware.
+SMEG_IV2_UPG/
+*.zip
+*.bin
+__pycache__/
+.DS_Store
